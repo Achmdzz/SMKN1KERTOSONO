@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Alamat dan formulir kontak SMK Negeri 1 Kertosono.">
+<title>Kontak | SMK Negeri 1 Kertosono</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wadah">
+    <a class="logo" href="index.html">SMK Negeri 1 Kertosono</a>
+    <nav aria-label="Menu utama">
+      <ul class="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="sarana.html">Sarana Pendidikan</a></li>
+        <li><a href="kontak.html" class="aktif">Kontak</a></li>
+        <li><a href="kelompok.html">Kelompok</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="judul-halaman">
+    <div class="wadah">
+      <h1>Kontak dan Pendaftaran</h1>
+      <p>Temukan alamat sekolah atau kirim pertanyaan lewat formulir.</p>
+    </div>
+  </section>
+
+  <section class="bagian">
+    <div class="wadah kisi dua">
+      <div>
+        <h2>Informasi Sekolah</h2>
+        <p><b>Alamat:</b><br>Jl. Langsep No. 24, Kelurahan Pelem, Kecamatan Kertosono, Kabupaten Nganjuk, Jawa Timur 64314</p>
+        <p><b>Situs resmi:</b><br>smkn1kertosono.sch.id</p>
+        <p><b>Kepala sekolah:</b><br>Moh. Sigit Nuryakin, S.T., M.T. </p>
+      </div>
+      <div class="kartu">
+        <h2>Kirim Pertanyaan</h2>
+        <form action="#" method="post">
+          <div>
+            <label for="nama">Nama lengkap</label>
+            <input type="text" id="nama" name="nama" required>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div>
+            <label for="topik">Topik</label>
+            <select id="topik" name="topik">
+              <option>Pendaftaran murid baru</option>
+              <option>Kompetensi keahlian</option>
+              <option>Sarana pendidikan</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+          <div>
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" required></textarea>
+          </div>
+          <button class="tombol" type="submit">Kirim Pesan</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wadah">
+    <span>&copy; 2026 Proyek tugas kelompok SMK Negeri 1 Kertosono. Bukan situs resmi sekolah.</span>
+    <span>Situs resmi: smkn1kertosono.sch.id</span>
+  </div>
+</footer>
+</body>
+</html>
